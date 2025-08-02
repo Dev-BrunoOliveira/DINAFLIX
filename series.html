@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DINAFLIX - Séries</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="DINAFLIX" />
+    <link rel="manifest" href="/site.webmanifest" />
+  </head>
+  <body>
+    <header class="navbar">
+      <img src="./IMG/LOGO/D_Prancheta 1.png" alt="Logo Dinaflix" class="logo" />
+
+      <div class="hamburger-menu">
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+      </div>
+
+      <nav>
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Início</a></li>
+          <li><a href="series.html">Séries</a></li>
+          <li><a href="filmes.html">Filmes</a></li>
+          <li><a href="minhalista.html">Minha Lista</a></li>
+        </ul>
+      </nav>
+      <img src="./IMG/LOGO/LOGOUSUARIO.png" alt="User Icon" class="user-icon" />
+    </header>
+
+    <section class="main-banner">
+      <img
+        src="./IMG/SERIES/banner Strange.jpg"
+        alt="Banner Série"
+        class="banner-image"
+      />
+      <div class="banner-info">
+        <h1>Stranger Things</h1>
+        <p>
+          Quando um garoto desaparece, uma pequena cidade descobre um mistério
+          envolvendo experiências secretas do governo, forças sobrenaturais e
+          uma garota muito estranha.
+        </p>
+        <button id="watchButton">Assistir Trailer</button>
+      </div>
+    </section>
+
+    <div id="video-container" class="video-container" style="display: none">
+      <iframe
+        id="trailerPlayer"
+        width="100%"
+        height="100%"
+        src="https://www.youtube.com/embed/b9EkMc79ZSU"
+        title="Trailer Stranger Things"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen
+      ></iframe>
+      <button id="closeButton">Fechar</button>
+    </div>
+
+    <section class="movie-row">
+      <h2>Séries em Alta</h2>
+      <div class="movie-list">
+        <div class="movie-item">
+          <img src="./IMG/SERIES/strangerthings.jpg" alt="Stranger Things" />
+        </div>
+        <div class="movie-item">
+          <img src="./IMG/SERIES/dark.jpg" alt="Dark" />
+        </div>
+        <div class="movie-item">
+          <img src="./IMG/SERIES/Breakingbad.jpg" alt="Breaking Bad" />
+        </div>
+        <div class="movie-item">
+          <img src="./IMG/SERIES/TheWalkingDead.jpg" alt="The Walking Dead" />
+        </div>
+        <div class="movie-item">
+          <img src="./IMG/SERIES/mindhunter.jpg" alt="Mindhunter" />
+        </div>
+        <div class="movie-item">
+          <img src="./IMG/SERIES/narcos.jpg" alt="Narcos" />
+        </div>
+        <div class="movie-item">
+          <img src="./IMG/SERIES/sopranos.jpg" alt="Sopranos" />
+        </div>
+        <div class="movie-item">
+          <img src="./IMG/SERIES/Eternauta.jpg" alt="Eternauta" />
+        </div>
+        <div class="movie-item">
+          <img src="./IMG/SERIES/b99.jpg" alt="B99" />
+        </div>
+        <div class="movie-item">
+          <img src="./IMG/SERIES/theoffice.jpg" alt="The Office" />
+        </div>
+        <div class="movie-item">
+          <img src="./IMG/SERIES/greyanatomy.jpg" alt="Grey Anatomy" />
+        </div>
+        <div class="movie-item">
+          <img src="./IMG/SERIES/prisonbreaking.jpg" alt="Prison Breaking" />
+        </div>
+        <div class="movie-item">
+          <img src="./IMG/SERIES/you.jpg" alt="You" />
+        </div>
+        <div class="movie-item">
+          <img src="./IMG/SERIES/friends.jpg" alt="Friends" />
+        </div>
+        <div class="movie-item">
+          <img src="./IMG/SERIES/thelastofus.jpg" alt="The Last of Us" />
+        </div>
+        <div class="movie-item">
+          <img src="./IMG/SERIES/ruptura.jpg" alt="Friends" />
+        </div>
+      </div>
+    </section>
+    <script src="./script.js"></script>
+    <footer>
+      © Essa página foi feita apenas para estudo sem fins lucrativos, 2025
+    </footer>
+  </body>
+</html>
